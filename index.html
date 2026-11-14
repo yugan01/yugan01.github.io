@@ -37,6 +37,15 @@
                 background-color: rgba(79, 70, 229, 0.14) !important;
             }
 
+            .from-blue-50 {
+                --tw-gradient-from: rgba(30, 58, 138, 0.30) var(--tw-gradient-from-position) !important;
+                --tw-gradient-to: rgba(30, 58, 138, 0) var(--tw-gradient-to-position) !important;
+            }
+
+            .to-indigo-50 {
+                --tw-gradient-to: rgba(49, 46, 129, 0.22) var(--tw-gradient-to-position) !important;
+            }
+
             .text-gray-900 {
                 color: #f3f4f6 !important;
             }
@@ -86,9 +95,9 @@
 <body class="bg-gray-50 text-gray-800 antialiased min-h-screen flex flex-col">
 
     <!-- TOP PROFILE BANNER & HERO SECTION -->
-    <header class="bg-white border-b border-gray-200 sticky top-0 z-50 shadow-sm">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+    <header class="bg-white border-b border-gray-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 py-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
                 
                 <!-- Profile Image & Core Details -->
                 <div class="flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
@@ -111,7 +120,7 @@
                 </div>
 
                 <!-- Education Summary Snippet -->
-                <div class="bg-gray-50 rounded-xl p-4 border border-gray-200 text-xs sm:text-sm max-w-sm w-full shadow-inner">
+                <div class="bg-gray-50 rounded-xl p-5 border border-gray-200 text-xs sm:text-sm max-w-md w-full shadow-inner">
                     <p class="font-semibold text-gray-900 mb-1 flex items-center gap-2"><i class="fa-solid fa-graduation-cap text-blue-500"></i> National University of Singapore</p>
                     <p class="text-gray-600 font-medium">Bachelor of Computing in Computer Science (Honours)</p>
                     <p class="text-gray-600 font-medium">Bachelor of Science in Life Sciences (Honours)</p>
@@ -122,79 +131,24 @@
         </div>
     </header>
     <!-- MAIN PORTFOLIO SHELL -->
-    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow w-full grid grid-cols-1 lg:grid-cols-3 gap-8">
+    <main class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 py-10 w-full flex-grow">
         
-        <!-- SIDEBAR: Publications, Distinctions & Core Tech Arsenal -->
-        <aside id="sidebar" class="space-y-6 lg:col-span-1 hidden">
-            
-            <!-- 1. Publications (Moved to Top) -->
-            <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
-                <h3 class="text-sm font-bold uppercase tracking-wider text-gray-400 mb-3 flex items-center gap-2">
-                    <i class="fa-solid fa-book-open text-blue-500"></i> Publications
-                </h3>
-                <div class="space-y-3">
-                    <div class="text-xs leading-relaxed">
-                        <p class="font-medium text-gray-900">Assessing the Risk of Falls in Older Adults Living in the Community Using Machine Learning Models with Imputation.</p>
-                        <p class="text-gray-500 mt-2">
-                            Vellampalli, A. T., <strong>Kumar, Y.</strong>, et al. —
-                            <span class="text-blue-600 font-semibold">AAAI-26 Student Abstract and Poster Program</span>,
-                            <em>Proceedings of the AAAI Conference on Artificial Intelligence</em>,
-                            40(48), 41418–41420, 2026.
-                        </p>
-                        <div class="flex flex-wrap gap-3 mt-3">
-                            <a href="https://doi.org/10.1609/aaai.v40i48.42291"
-                               target="_blank" rel="noopener noreferrer"
-                               class="text-blue-600 hover:text-blue-800 font-semibold transition flex items-center gap-1.5">
-                                <i class="fa-solid fa-link"></i> DOI
-                            </a>
-                            <a href="publications/vellampalli-kumar-aaai26.pdf"
-                               target="_blank" rel="noopener noreferrer"
-                               class="text-blue-600 hover:text-blue-800 font-semibold transition flex items-center gap-1.5">
-                                <i class="fa-regular fa-file-pdf"></i> PDF
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Distinctions (Moved to Middle) -->
-            <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
-                <h3 class="text-sm font-bold uppercase tracking-wider text-gray-400 mb-3 flex items-center gap-2">
-                    <i class="fa-solid fa-trophy text-blue-500"></i> Distinctions
-                </h3>
-                <ul class="space-y-2.5 text-xs text-gray-600">
-                    <li class="flex items-start gap-2">
-                        <span><strong>Dean's List</strong> (Academic Year 25/26 Semester 2, Computing Degree)</span>
-                    </li>
-                    <li class="flex items-start gap-2">
-                        <span><strong>Dean's List</strong> (Academic Year 25/26 Semester 2, Life Sciences Degree)</span>
-                    </li>
-                    <li class="flex items-start gap-2">
-                        <span><strong>Dean's List</strong> (Academic Year 23/24 Semester 1, Life Sciences Degree)</span>
-                    </li>
-                    <li class="flex items-start gap-2">
-                        <span><strong>NUS Merit Scholarship</strong> (Bond-free undergraduate scholarship offered by NUS)</span>
-                    </li>
-                    <li class="flex items-start gap-2">
-                        <span><strong>Competent Communicator Award</strong> (Toastmasters International)</span>
-                    </li>
-                </ul>
-            </div>
-</aside>
-
-        <!-- TWO TABS CONTENT WINDOW -->
-        <section id="content-section" class="lg:col-span-3 flex flex-col">
+        <!-- PORTFOLIO CONTENT -->
+        <section id="content-section" class="flex flex-col">
             
             <!-- Tab Headers -->
-            <div class="flex border-b border-gray-200 mb-6 bg-white rounded-xl p-1 shadow-sm border">
-                <button onclick="switchTab('about')" id="btn-about" class="w-1/3 py-2.5 text-center text-sm font-medium transition rounded-lg tab-active border-b-2 border-transparent">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-1 border border-gray-200 mb-8 bg-white rounded-xl p-1.5 shadow-sm">
+                <button onclick="switchTab('about')" id="btn-about" class="py-3 text-center text-sm font-medium transition rounded-lg tab-active border-b-2 border-transparent">
                     <i class="fa-regular fa-user mr-2"></i>About
                 </button>
-                <button onclick="switchTab('experience')" id="btn-experience" class="w-1/3 py-2.5 text-center text-sm font-medium transition text-gray-500 hover:text-blue-600 rounded-lg border-b-2 border-transparent">
+                <button onclick="switchTab('experience')" id="btn-experience" class="py-3 text-center text-sm font-medium transition text-gray-500 hover:text-blue-600 rounded-lg border-b-2 border-transparent">
                     <i class="fa-solid fa-briefcase mr-2"></i>Experience
                 </button>
-                <button onclick="switchTab('projects')" id="btn-projects" class="w-1/3 py-2.5 text-center text-sm font-medium transition text-gray-500 hover:text-blue-600 rounded-lg border-b-2 border-transparent">
+                <button onclick="switchTab('projects')" id="btn-projects" class="py-3 text-center text-sm font-medium transition text-gray-500 hover:text-blue-600 rounded-lg border-b-2 border-transparent">
                     <i class="fa-solid fa-diagram-project mr-2"></i>Projects
+                </button>
+                <button onclick="switchTab('recognition')" id="btn-recognition" class="py-3 text-center text-sm font-medium transition text-gray-500 hover:text-blue-600 rounded-lg border-b-2 border-transparent">
+                    <i class="fa-solid fa-award mr-2"></i>Publications &amp; Achievements
                 </button>
             </div>
 
@@ -202,7 +156,7 @@
             <div id="panel-about">
                 <div class="bg-white border border-gray-200 rounded-xl p-6 sm:p-8 shadow-sm">
                     <h2 class="text-2xl font-bold text-gray-900 tracking-tight mb-4">About</h2>
-            <div class="space-y-4 text-sm sm:text-base leading-relaxed text-gray-600">
+            <div class="space-y-4 text-sm leading-relaxed text-gray-600">
                 <p>
                     Hey, I’m Yugan. I’m a final-year Double Degree student at the National University of Singapore (NUS),
                     pursuing <strong class="text-gray-900">Computer Science and Life Sciences</strong>. I’m particularly
@@ -409,12 +363,50 @@
                 </div>
             </div>
 
+            <!-- TAB 4: PUBLICATIONS & RECOGNITION PANEL -->
+            <div id="panel-recognition" class="hidden space-y-6">
+                <div class="grid lg:grid-cols-5 gap-6">
+                    <article class="lg:col-span-3 bg-white border border-gray-200 rounded-xl p-6 sm:p-8 shadow-sm">
+                        <p class="text-sm font-bold uppercase tracking-wider text-blue-600 mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-book-open"></i> Publication
+                        </p>
+                        <h2 class="text-lg sm:text-xl font-bold text-gray-900 leading-snug">Assessing the Risk of Falls in Older Adults Living in the Community Using Machine Learning Models with Imputation</h2>
+                        <p class="text-sm leading-relaxed text-gray-600 mt-4">
+                            Vellampalli, A. T., <strong class="text-gray-900">Kumar, Y.</strong>, et al. —
+                            <span class="text-blue-600 font-semibold">AAAI-26 Student Abstract and Poster Program</span>.
+                            <em>Proceedings of the AAAI Conference on Artificial Intelligence</em>, 40(48), 41418–41420, 2026.
+                        </p>
+                        <div class="flex flex-wrap gap-3 mt-6">
+                            <a href="https://doi.org/10.1609/aaai.v40i48.42291" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 transition">
+                                <i class="fa-solid fa-link"></i> View DOI
+                            </a>
+                            <a href="publications/vellampalli-kumar-aaai26.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-gray-200 px-4 py-2.5 text-sm font-semibold text-gray-700 hover:border-blue-300 hover:text-blue-600 transition">
+                                <i class="fa-regular fa-file-pdf"></i> Read PDF
+                            </a>
+                        </div>
+                    </article>
+
+                    <aside class="lg:col-span-2 bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-100 rounded-xl p-6 sm:p-8 shadow-sm">
+                        <p class="text-sm font-bold uppercase tracking-wider text-blue-600 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-trophy"></i> Distinctions
+                        </p>
+                        <ul class="space-y-4 text-sm leading-relaxed text-gray-700">
+                            <li><strong class="text-gray-900">Dean's List</strong><br>AY 25/26 Semester 2, Computing Degree</li>
+                            <li><strong class="text-gray-900">Dean's List</strong><br>AY 25/26 Semester 2, Life Sciences Degree</li>
+                            <li><strong class="text-gray-900">Dean's List</strong><br>AY 23/24 Semester 1, Life Sciences Degree</li>
+                            <li><strong class="text-gray-900">NUS Merit Scholarship</strong><br>Bond-free undergraduate scholarship offered by NUS</li>
+                            <li><strong class="text-gray-900">Competent Communicator Award</strong><br>Toastmasters International</li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+
         </section>
     </main>
 
     <!-- COMPACT FOOTER -->
-    <footer class="bg-white border-t border-gray-200 py-6 mt-12 text-center text-xs text-gray-400">
-        <div class="max-w-5xl mx-auto px-4">
+    <footer class="bg-white border-t border-gray-200 py-6 mt-8 text-center text-xs text-gray-400">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
             &copy; 2026 Patchandi Yugan Kumar. All rights reserved. Built natively with HTML & Tailwind.
         </div>
     </footer>
@@ -425,17 +417,16 @@
             const panels = {
                 about: document.getElementById('panel-about'),
                 experience: document.getElementById('panel-experience'),
-                projects: document.getElementById('panel-projects')
+                projects: document.getElementById('panel-projects'),
+                recognition: document.getElementById('panel-recognition')
             };
 
             const buttons = {
                 about: document.getElementById('btn-about'),
                 experience: document.getElementById('btn-experience'),
-                projects: document.getElementById('btn-projects')
+                projects: document.getElementById('btn-projects'),
+                recognition: document.getElementById('btn-recognition')
             };
-
-            const sidebar = document.getElementById('sidebar');
-            const contentSection = document.getElementById('content-section');
 
             Object.keys(panels).forEach((key) => {
                 if (key === tabId) {
@@ -449,15 +440,6 @@
                 }
             });
 
-            if (tabId === 'about') {
-                sidebar.classList.add('hidden');
-                contentSection.classList.remove('lg:col-span-2');
-                contentSection.classList.add('lg:col-span-3');
-            } else {
-                sidebar.classList.remove('hidden');
-                contentSection.classList.remove('lg:col-span-3');
-                contentSection.classList.add('lg:col-span-2');
-            }
         }
     </script>
 </body>
