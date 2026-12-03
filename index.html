@@ -13,10 +13,12 @@
         body { font-family: 'Inter', sans-serif; }
         .tab-active { border-color: #3b82f6; color: #3b82f6; font-weight: 600; }
         .date-badge { background-color: #eff6ff; color: #1d4ed8; }
+        .project-resource { color: #1d4ed8; text-decoration: underline; text-underline-offset: 3px; }
 
         /* Follow the user's operating-system/browser appearance setting */
         @media (prefers-color-scheme: dark) {
             .date-badge { background-color: rgba(59, 130, 246, 0.16); color: #93c5fd; }
+            .project-resource { color: #93c5fd; }
             body {
                 background-color: #0f1117 !important;
                 color: #e5e7eb !important;
@@ -233,10 +235,8 @@
                 <div class="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:border-blue-200 transition duration-200">
                     <div class="grid grid-cols-[minmax(0,1fr)_auto] gap-4 items-start mb-3">
                         <div class="min-w-0">
-                            <h4 class="text-base sm:text-lg font-bold text-gray-900 hover:text-blue-600 transition">
-                                <a href="https://github.com/yugan01/CP4101_FYP" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2">
-                                    XR Applications of the Apple Vision Pro <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400"></i>
-                                </a>
+                            <h4 class="text-base sm:text-lg font-bold text-gray-900">
+                                XR Applications of the Apple Vision Pro (<a href="https://github.com/yugan01/CP4101_FYP" target="_blank" rel="noopener noreferrer" class="project-resource">link</a>)
                             </h4>
                             <p class="text-sm text-gray-600 font-medium">Computer Science Final Year Project (FYP)</p>
                         </div>
@@ -256,15 +256,9 @@
                     <div class="grid grid-cols-[minmax(0,1fr)_auto] gap-4 items-start mb-3">
                         <div class="min-w-0">
                             <h4 class="text-base sm:text-lg font-bold text-gray-900">
-                                Agentic Workflow Generation & Execution System
+                                Agentic Workflow Generation & Execution System (<a href="projects/agentic-workflows-project.pdf" target="_blank" rel="noopener noreferrer" class="project-resource">pdf</a>)
                             </h4>
                             <p class="text-sm text-gray-600 font-medium">Machine Learning Systems / Agentic AI Team Project</p>
-                            <a href="projects/agentic-workflows-project.pdf"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="inline-flex items-center gap-1.5 mt-2 text-xs text-blue-600 hover:text-blue-800 font-semibold transition">
-                                <i class="fa-regular fa-file-pdf"></i> PDF
-                            </a>
                         </div>
                         <span class="date-badge px-2.5 py-1 text-xs font-semibold rounded-md whitespace-nowrap">Feb 2026 - Apr 2026</span>
                     </div>
@@ -282,15 +276,9 @@
                     <div class="grid grid-cols-[minmax(0,1fr)_auto] gap-4 items-start mb-3">
                         <div class="min-w-0">
                             <h4 class="text-base sm:text-lg font-bold text-gray-900">
-                                Analysis and Implementation of K-Means Clustering Algorithms
+                                Analysis and Implementation of K-Means Clustering Algorithms (<a href="projects/kmeans-analysis-project.pdf" target="_blank" rel="noopener noreferrer" class="project-resource">pdf</a>)
                             </h4>
                             <p class="text-sm text-gray-600 font-medium">Algorithms / Machine Learning Project</p>
-                            <a href="projects/kmeans-analysis-project.pdf"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="inline-flex items-center gap-1.5 mt-2 text-xs text-blue-600 hover:text-blue-800 font-semibold transition">
-                                <i class="fa-regular fa-file-pdf"></i> PDF
-                            </a>
                         </div>
                         <span class="date-badge px-2.5 py-1 text-xs font-semibold rounded-md whitespace-nowrap">Aug 2025 - Nov 2025</span>
                     </div>
@@ -306,10 +294,8 @@
                 <div class="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:border-blue-200 transition duration-200">
                     <div class="grid grid-cols-[minmax(0,1fr)_auto] gap-4 items-start mb-3">
                         <div class="min-w-0">
-                            <h4 class="text-base sm:text-lg font-bold text-gray-900 hover:text-blue-600 transition">
-                                <a href="https://ay2425s1-cs2103t-f10-2.github.io/tp/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2">
-                                    ClinicConnect <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400"></i>
-                                </a>
+                            <h4 class="text-base sm:text-lg font-bold text-gray-900">
+                                ClinicConnect (<a href="https://ay2425s1-cs2103t-f10-2.github.io/tp/" target="_blank" rel="noopener noreferrer" class="project-resource">link</a>)
                             </h4>
                             <p class="text-sm text-gray-600 font-medium">Full Stack Healthcare Administration Application</p>
                         </div>
@@ -326,10 +312,8 @@
                 <div class="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:border-blue-200 transition duration-200">
                     <div class="grid grid-cols-[minmax(0,1fr)_auto] gap-4 items-start mb-3">
                         <div class="min-w-0">
-                            <h4 class="text-base sm:text-lg font-bold text-gray-900 hover:text-blue-600 transition">
-                                <a href="https://github.com/hua-en/antibody-benchmark-scripts" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2">
-                                    Benchmarking protein folding algorithms to predict antibody prediction in HPC servers <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400"></i>
-                                </a>
+                            <h4 class="text-base sm:text-lg font-bold text-gray-900">
+                                Benchmarking protein folding algorithms to predict antibody prediction in HPC servers (<a href="https://github.com/hua-en/antibody-benchmark-scripts" target="_blank" rel="noopener noreferrer" class="project-resource">link</a>)
                             </h4>
                             <p class="text-sm text-gray-600 font-medium">Computational Biology & Bioinformatics Systems</p>
                         </div>
@@ -347,10 +331,8 @@
                 <div class="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:border-blue-200 transition duration-200">
                     <div class="grid grid-cols-[minmax(0,1fr)_auto] gap-4 items-start mb-3">
                         <div class="min-w-0">
-                            <h4 class="text-base sm:text-lg font-bold text-gray-900 hover:text-blue-600 transition">
-                                <a href="https://github.com/yugan01/Tiktok-Peppikah" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2">
-                                    API Gateway Based on CloudWeGo <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400"></i>
-                                </a>
+                            <h4 class="text-base sm:text-lg font-bold text-gray-900">
+                                API Gateway Based on CloudWeGo (<a href="https://github.com/yugan01/Tiktok-Peppikah" target="_blank" rel="noopener noreferrer" class="project-resource">link</a>)
                             </h4>
                             <p class="text-sm text-gray-600 font-medium">Independent Distributed Software Systems Project</p>
                         </div>
