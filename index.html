@@ -231,6 +231,28 @@
 
             <!-- TAB 3: PROJECTS PANEL -->
             <div id="panel-projects" class="space-y-6 hidden">
+                <!-- MIND News Recommendation -->
+                <div class="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:border-blue-200 transition duration-200">
+                    <div class="grid grid-cols-[minmax(0,1fr)_auto] gap-4 items-start mb-3">
+                        <div class="min-w-0">
+                            <h4 class="text-base sm:text-lg font-bold text-gray-900">
+                                War of Embeddings: News Recommendation (<a href="https://github.com/yugan01/mind-news-recommendation" target="_blank" rel="noopener noreferrer" class="project-resource">code</a>)
+                            </h4>
+                            <p class="text-sm text-gray-600 font-medium">CP4285 / News Recommendation Team Project</p>
+                        </div>
+                        <span class="date-badge px-2.5 py-1 text-xs font-semibold rounded-md whitespace-nowrap">Aug 2026 - Nov 2026</span>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-3"><strong>Tech stack:</strong> Python, NumPy, PyTorch, Sentence Transformers / EmbeddingGemma 2; scikit-learn and SciPy for the initial TF-IDF baseline.</p>
+                    <ul class="list-disc pl-5 text-sm text-gray-600 space-y-2">
+                        <li>Investigated how article meaning and user clicks support personalized news recommendations on <strong>MIND-small</strong>. Our team compared frozen semantic embeddings, a two-tower neural model, LightGCN, BPR matrix factorization, and a popularity baseline.</li>
+                        <li>Initiated the implementation by writing the article and behaviour data parsers, popularity and TF-IDF baselines, prediction exports, and unit tests, then running the preliminary experiments on <strong>5,000 users</strong>.</li>
+                        <li>Implemented <strong>NDCG@5, MRR, and paired user-level bootstrap confidence intervals</strong> to compare ranking quality and quantify uncertainty, establishing the initial experimental foundation for the team's later models.</li>
+                        <li>Our development results showed that frozen semantic embeddings outperformed the click-trained two-tower model, prompting closer examination of representation compression, popularity bias, cold start, and potentially noisy click signals.</li>
+                        <li>Presented our methodology, findings, and limitations at the <strong>29th SoC Term Project Showcase (STePS)</strong>, where our project won <strong>2nd place in its category through audience voting</strong> by participants and visitors.</li>
+                        <li>Learnt to distinguish evidence from hypotheses when a professor challenged our explanation of click noise, and to propose controls and ablations to test alternative explanations. Used analogies and selected essential details to explain technical concepts to visitors with different backgrounds, adapting to their questions and reactions.</li>
+                    </ul>
+                </div>
+
                 <!-- Apple Vision Pro FYP -->
                 <div class="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:border-blue-200 transition duration-200">
                     <div class="grid grid-cols-[minmax(0,1fr)_auto] gap-4 items-start mb-3">
